@@ -31,27 +31,27 @@
 		<dc:title id="title">Antony and Cleopatra</dc:title>
 		<meta property="file-as" refines="#title">Antony and Cleopatra</meta>
 		<dc:subject id="subject-1">Generals--Rome--Drama</dc:subject>
-		<dc:subject id="subject-2">Queens--Egypt--Drama</dc:subject>
-		<dc:subject id="subject-3">Antonius, Marcus, 83 B.C.?-30 B.C.--Drama</dc:subject>
-		<dc:subject id="subject-4">Cleopatra, Queen of Egypt, -30 B.C.--Drama</dc:subject>
-		<dc:subject id="subject-5">Tragedies</dc:subject>
-		<dc:subject id="subject-6">Romans--Egypt--Drama</dc:subject>
-		<dc:subject id="subject-7">Egypt--History--332-30 B.C.--Drama</dc:subject>
-		<dc:subject id="subject-8">Rome--History--Civil War, 43-31 B.C.--Drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008117846</meta>
+		<dc:subject id="subject-2">Queens--Egypt--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008122838</meta>
+		<dc:subject id="subject-3">Antonius, Marcus, 83 B.C.?-30 B.C.--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Cleopatra, Queen of Egypt, -30 B.C.--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Tragedies</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2001009136</meta>
+		<dc:subject id="subject-6">Romans--Egypt--Drama</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008111015</meta>
+		<dc:subject id="subject-7">Egypt--History--332-30 B.C.--Drama</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008114907</meta>
+		<dc:subject id="subject-8">Rome--History--Civil War, 43-31 B.C.--Drama</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
 		<meta property="schema:genre">Drama</meta>
